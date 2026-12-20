@@ -1,6 +1,6 @@
 package cli;
-import utils.Logger;
-import utils.ValidationUtil;
+import util.Logger;
+import util.ValidationUtil;
 import java.util.Scanner;
 
 public class InputHandler {

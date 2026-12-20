@@ -1,7 +1,5 @@
 package cli;
-import cli.InputHandler;
-import utils.Logger;
-import utils.ValidationUtil;
+import util.Logger;
 
 public class MainMenu {
     public static void Login() {
